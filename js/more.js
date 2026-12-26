@@ -8,7 +8,7 @@ import { S, setSetting, loadAll, loadDemo, removeDemo, hasDemo, startFresh, file
 import { makeBackup, peekBackup, restoreBackup } from './backup.js';
 import { DEFAULT_SETTINGS } from './seed.js';
 
-export const APP_VERSION = '1.2';
+export const APP_VERSION = '1.3';
 
 route('more', () => html`
   ${pageHead('More')}

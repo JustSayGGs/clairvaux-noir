@@ -11,13 +11,17 @@ export const DEFAULT_SETTINGS = {
   ],
   boardCols: 2,
   gradeNames: ['Not started', 'Rough', 'Getting there', 'Locked in'],
-  programs: ['Foundation', 'Heel work', 'Manners', 'Off-leash'],
+  programs: ['Marker words', 'Foundation', 'Heel work', 'Manners', 'Off-leash'],
   board: {},
   lastBackupAt: '',
   welcomed: false,
 };
 
 const STARTER_COMMANDS = [
+  // her own marker system, from the marker words article on cncanine.com
+  ['Yes', 'You got it, reward is coming', 'Marker words'],
+  ['Good', 'Keep going', 'Marker words'],
+  ['No', 'Not that, try something else', 'Marker words'],
   ['Sitz', 'Sit', 'Foundation'],
   ['Platz', 'Down', 'Foundation'],
   ['Steh', 'Stand', 'Foundation'],
@@ -27,7 +31,6 @@ const STARTER_COMMANDS = [
   ['Fuss', 'Heel at my side', 'Heel work'],
   ['Aus', 'Let go, drop it', 'Manners'],
   ['Pfui', 'Leave it', 'Manners'],
-  ['Nein', 'No', 'Manners'],
   ['Bring', 'Fetch', 'Off-leash'],
   ['Voraus', 'Send ahead', 'Off-leash'],
   ['Gib Laut', 'Speak', 'Off-leash'],

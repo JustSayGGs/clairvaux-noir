@@ -140,7 +140,7 @@ export async function drawProgressCard(dog) {
   x.font = '120px Anton, "Arial Narrow", sans-serif';
   x.fillText(dog.name, 70, 165, W - 140);
   x.font = '40px "Epilogue", system-ui, sans-serif';
-  x.fillStyle = '#C9D2CE';
+  x.fillStyle = '#CFCFDA';
   x.fillText(`Progress card, ${fmtDateYear(todayStr())}`, 72, 222);
   let y = 300;
   if (!lines.length) {
