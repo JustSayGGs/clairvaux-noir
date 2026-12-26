@@ -1,30 +1,30 @@
-/* Clairvaux Noir. Charcoal, sage and slate violet, from her logo and page banner. Anton for the words she says out loud, Fira Sans for everything else. */
+/* Clairvaux Noir. Charcoal, slate purple and bright purple, from her website. Anton for the words she says out loud, Epilogue Sans for everything else. */
 @font-face { font-family: "Anton"; src: url("../fonts/anton.woff") format("woff"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Fira Sans"; src: url("../fonts/fira-400.woff") format("woff"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Fira Sans"; src: url("../fonts/fira-500.woff") format("woff"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Fira Sans"; src: url("../fonts/fira-700.woff") format("woff"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url("../fonts/epilogue-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url("../fonts/epilogue-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Epilogue"; src: url("../fonts/epilogue-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
-  --field: #222425;
-  --field-deep: #131415;
-  --field-soft: #DFE6E3;
-  --chalk: #EDF0EF;
+  --field: #2F2F2F;
+  --field-deep: #222222;
+  --field-soft: #E6E6F0;
+  --chalk: #F5F5F5;
   --paper: #FFFFFF;
-  --ink: #18191A;
-  --ink-2: #505856;
-  --line: #D2D9D6;
-  --brass: #A1ADA9;
+  --ink: #222222;
+  --ink-2: #55565F;
+  --line: #D4D4D4;
+  --brass: #A994DE;
   --brass-soft: #FBF1D6;
   --brass-ink: #6F4E00;
   --red: #B23324;
   --red-soft: #FBE8E4;
-  --sky: #5B5A82;
-  --sky-soft: #E6E6F0;
+  --sky: #5E5F86;
+  --sky-soft: #ECECF4;
   --tab-h: 60px;
   --safe-b: env(safe-area-inset-bottom, 0px);
   --safe-t: env(safe-area-inset-top, 0px);
   --display: "Anton", "Avenir Next Condensed", "Arial Narrow", sans-serif;
-  --body: "Fira Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --body: "Epilogue", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 * { box-sizing: border-box; }

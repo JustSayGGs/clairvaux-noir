@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the phone so it opens with no signal.
 // GG: change VERSION every time you upload new app files, so phones pick up the update.
-const VERSION = 'kadie-v1.1.0';
+const VERSION = 'kadie-v1.2.0';
 const SHELL = [
   './',
   './index.html',
@@ -21,9 +21,9 @@ const SHELL = [
   './js/today.js',
   './js/more.js',
   './fonts/anton.woff',
-  './fonts/fira-400.woff',
-  './fonts/fira-500.woff',
-  './fonts/fira-700.woff',
+  './fonts/epilogue-400.woff2',
+  './fonts/epilogue-500.woff2',
+  './fonts/epilogue-700.woff2',
   './icons/apple-touch-icon.png',
   './icons/favicon-32.png',
   './icons/icon-192.png',

@@ -133,35 +133,35 @@ export async function drawProgressCard(dog) {
   c.width = W; c.height = H;
   const x = c.getContext('2d');
   try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch (e) { /* draw with what is there */ }
-  x.fillStyle = '#EDF0EF'; x.fillRect(0, 0, W, H);
-  x.fillStyle = '#222425'; x.fillRect(0, 0, W, 250);
-  x.fillStyle = '#A1ADA9'; x.fillRect(0, 250, W, 10);
+  x.fillStyle = '#F5F5F5'; x.fillRect(0, 0, W, H);
+  x.fillStyle = '#2F2F2F'; x.fillRect(0, 0, W, 250);
+  x.fillStyle = '#A994DE'; x.fillRect(0, 250, W, 10);
   x.fillStyle = '#FFFFFF'; x.textBaseline = 'alphabetic';
   x.font = '120px Anton, "Arial Narrow", sans-serif';
   x.fillText(dog.name, 70, 165, W - 140);
-  x.font = '40px "Fira Sans", system-ui, sans-serif';
+  x.font = '40px "Epilogue", system-ui, sans-serif';
   x.fillStyle = '#C9D2CE';
   x.fillText(`Progress card, ${fmtDateYear(todayStr())}`, 72, 222);
   let y = 300;
   if (!lines.length) {
-    x.fillStyle = '#505856'; x.font = '44px "Fira Sans", system-ui, sans-serif';
+    x.fillStyle = '#55565F'; x.font = '44px "Epilogue", system-ui, sans-serif';
     x.fillText('Nothing graded yet.', 70, y + 70);
   }
   for (const { c: cmd, g } of lines) {
-    x.fillStyle = '#18191A'; x.font = '74px Anton, "Arial Narrow", sans-serif';
+    x.fillStyle = '#222222'; x.font = '74px Anton, "Arial Narrow", sans-serif';
     x.fillText(cmd.word, 70, y + 74, 420);
-    x.fillStyle = '#505856'; x.font = '34px "Fira Sans", system-ui, sans-serif';
+    x.fillStyle = '#55565F'; x.font = '34px "Epilogue", system-ui, sans-serif';
     x.fillText(cmd.meaning, 72, y + 116, 440);
     for (let i = 0; i < 3; i++) {
-      x.fillStyle = g.level > i ? '#222425' : '#D2D9D6';
+      x.fillStyle = g.level > i ? '#2F2F2F' : '#D4D4D4';
       x.fillRect(560 + i * 74, y + 34, 62, 26);
     }
-    x.fillStyle = '#18191A'; x.font = '500 38px "Fira Sans", system-ui, sans-serif';
+    x.fillStyle = '#222222'; x.font = '500 38px "Epilogue", system-ui, sans-serif';
     x.fillText(gradeName(g.level), 800, y + 60, 230);
-    x.fillStyle = '#D2D9D6'; x.fillRect(70, y + rowH - 4, W - 140, 2);
+    x.fillStyle = '#D4D4D4'; x.fillRect(70, y + rowH - 4, W - 140, 2);
     y += rowH;
   }
-  x.fillStyle = '#505856'; x.font = '36px "Fira Sans", system-ui, sans-serif';
+  x.fillStyle = '#55565F'; x.font = '36px "Epilogue", system-ui, sans-serif';
   x.fillText(S.settings.businessName || S.settings.trainerName || '', 70, H - 56, W - 140);
   return new Promise((resolve, reject) => c.toBlob((b) => (b ? resolve(b) : reject(new Error('Could not make the picture'))), 'image/png'));
 }
